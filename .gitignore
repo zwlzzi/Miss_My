@@ -1,0 +1,11 @@
+# VS缓存目录
+.vs/
+# 编译输出文件
+bin/
+Debug/
+Release/
+# 运行生成结果
+Cam3DlistResult/
+# 日志临时文件
+*.log
+*.tmp

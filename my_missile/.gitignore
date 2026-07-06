@@ -1,0 +1,15 @@
+/bin
+/obj
+/HKING/bin/Debug/*.xml
+/packages/Newtonsoft.Json.13.0.2/lib/net20/*.dll
+/packages/System.Diagnostics.PerformanceCounter.4.7.0/*.txt
+/HKING/obj/Debug
+/GoLMI/obj/Debug
+/GoLMI/bin/
+.vs/
+/packages/EntityFramework.6.2.0/lib/net40/zh-Hans/*.dll
+/Cam3DlistResult/obj/Debug
+/Vision
+/packages/System.Diagnostics.PerformanceCounter.4.7.0/ref/net472
+/packages/System.Diagnostics.PerformanceCounter.4.7.0/ref/MonoTouch10
+/CControls/CControls/bin/Debug
